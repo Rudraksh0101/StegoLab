@@ -1,0 +1,19 @@
+[package]
+name = "stego_core"
+version = "0.1.0"
+edition = "2021"
+description = "Modular multimedia steganography engine with Python bindings"
+license = "MIT"
+
+[lib]
+name = "stego_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+pyo3 = { version = "0.23", features = ["extension-module"] }
+sha2 = "0.10"
+thiserror = "2"
+
+[dev-dependencies]
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }

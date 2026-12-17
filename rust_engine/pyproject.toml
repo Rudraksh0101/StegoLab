@@ -1,0 +1,13 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "stego-core"
+version = "0.1.0"
+description = "Rust steganography engine for the StegoLab project"
+requires-python = ">=3.9"
+
+[tool.maturin]
+module-name = "stego_core"
+features = ["pyo3/extension-module"]
